@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Suricata Logs
+logs/*.json
+logs/*.log
+
+# Generated incident logs
+incident_log.txt
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
